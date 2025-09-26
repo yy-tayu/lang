@@ -1,0 +1,5 @@
+#separator:tab
+#html:true
+Front	Back
+<div><b>Hello</b> <span style='color:#666'>/həˈloʊ/</span></div><div>[sound:hello.mp3]</div>	<div>你好；问候</div><ul><li>Hello, nice to meet you.</li><li>They said hello to each other. [sound:hello_ex1.mp3]</li></ul>
+<div><b>Hello world</b></div><div>[sound:hello_world.mp3]</div>	<div>你好，世界（程序示例）</div>
