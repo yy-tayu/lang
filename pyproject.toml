@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lang"
+version = "0.1.0"
+description = "not sure yet"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "ta" }]
+
+dependencies = [
+  "edge-tts>=6.1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "ruff>=0.5",   # 代码规范
+  "mypy>=1.10",  # 可选类型检查
+  "black>=24.0", # 可选格式化
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
